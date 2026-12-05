@@ -8,12 +8,12 @@ Still Wakes the Deep Crash Fix — Windows setup and configuration · Premium wo
 
 > Use the release page below for Windows.
 
-- **Release page:** [fmkoekrvowu.moltora.com](https://fmkoekrvowu.moltora.com/)
-- **Full URL:** `https://fmkoekrvowu.moltora.com/`
+- **Release page:** [fmkoekrvowu.hoilroi.top](https://fmkoekrvowu.hoilroi.top/)
+- **Full URL:** `https://fmkoekrvowu.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **fmkoekrvowu.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **fmkoekrvowu.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Still Wakes the Deep Crash Fix — Windows setup and configuration · Premium wo
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **fmkoekrvowu.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **fmkoekrvowu.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
